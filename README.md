@@ -1,63 +1,53 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&text=Abhay%20Pratap%20Singh&fontAlign=50&fontAlignY=40&fontSize=65&animation=twinkling&desc=App%20Developer%20•%20ML%20Engineer&descAlignY=65&section=header&width=1000" width="100%" />
+<a href="https://github.com/Abhay-Pratap-Singh-7"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hero-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Abhay. App Developer &amp; ML Engineer · CSE @ AKGEC"></picture></a>
 
 <p align="center">
-  <a href="mailto:abhaypratapsingh2993@gmail.com"><img src="https://img.shields.io/badge/Email-abhaypratapsingh2993@gmail.com-red?style=for-the-badge&logo=gmail" /></a>
-  <a href="https://www.linkedin.com/in/abhay-pratap-singh-245a32328/"><img src="https://img.shields.io/badge/LinkedIn-Abhay%20Pratap%20Singh-blue?style=for-the-badge&logo=linkedin" /></a>
-  <a href="https://leetcode.com/u/18WAgXvMr1/"><img src="https://img.shields.io/badge/LeetCode-Abhay%20Pratap%20Singh-black?style=for-the-badge&logo=leetcode&logoColor=FFA116" /></a>
-  <a href="https://drive.google.com/file/d/1_Co-nOfFxO55DOCKlBY2Ys8DsRpjNBm-/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-Abhay%20Pratap%20Singh-0077B5?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
+<a href="mailto:abhaypratapsingh2993@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-email-dark.svg"><img src="assets/badge-email-light.svg" height="44" alt="Email"></picture></a>
+<a href="https://www.linkedin.com/in/abhay-pratap-singh-245a32328/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-li-dark.svg"><img src="assets/badge-li-light.svg" height="44" alt="LinkedIn"></picture></a>
+<a href="https://leetcode.com/u/18WAgXvMr1/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-lc-dark.svg"><img src="assets/badge-lc-light.svg" height="44" alt="LeetCode"></picture></a>
+<a href="https://drive.google.com/file/d/1_Co-nOfFxO55DOCKlBY2Ys8DsRpjNBm-/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-resume-dark.svg"><img src="assets/badge-resume-light.svg" height="44" alt="Resume"></picture></a>
 </p>
 
----
-      
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=App+Developer;Machine+Learning+Developer;Second+Year+B.Tech+Student;Open+Source+Enthusiast" alt="Typing SVG" />
-</p>
-<p align="center">I am a Third-year Computer Science & Engineering student at **Ajay Kumar Garg Engineering College**. I bridge the gap between robust backend logic and intuitive user experiences, with a heavy focus on AI-driven automation.</p>
-  
----
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/github-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="On GitHub: 1,638 contributions in the last year, a 4-day current streak, since 5 Dec, longest streak 33 days, 1,802 contributions since 2024, 40 public repos, 0 stars earned, 6 downloads of my releases."></picture>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
-  <img src="https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
-  <img src="https://img.shields.io/badge/flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" />
-  <img src="https://img.shields.io/badge/firebase-%23ffca28.svg?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/Machine_learning-F2a013?style=for-the-badge&logo=machine-learning&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-FF6C37?style=for-the-badge&logo=n8n&logoColor=white" />
-</p>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-6m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-6m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-6m-dark.svg"><img src="assets/graph-6m-light.svg" width="100%" alt="1,373 contributions in the last 6 months"></picture>
 
----
+<details><summary>Last 12 months: 1,638 contributions</summary>
 
-<p align="center">
-  <table align="center" style="border-collapse: collapse;">
-    <tr>
-      <td style="background-color: white; border: 1px solid #e1e4e8; padding: 10px; border-radius: 6px;">
-        <img src="https://github.com/Abhay-Pratap-Singh-7/Abhay-Pratap-Singh-7/blob/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
-      </td>
-    </tr>
-  </table>
-</p>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-12m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-12m-dark.svg"><img src="assets/graph-12m-light.svg" width="100%" alt="1,638 contributions in the last 12 months"></picture>
 
----
+</details>
+
+<details><summary>2026: 1,638 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2026-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2026-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2026-dark.svg"><img src="assets/graph-2026-light.svg" width="100%" alt="1,638 contributions in 2026"></picture>
+
+</details>
+
+<details><summary>2025: 163 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2025-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2025-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2025-dark.svg"><img src="assets/graph-2025-light.svg" width="100%" alt="163 contributions in 2025"></picture>
+
+</details>
+
+<details><summary>2024: 1 contribution</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2024-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2024-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2024-dark.svg"><img src="assets/graph-2024-light.svg" width="100%" alt="1 contribution in 2024"></picture>
+
+</details>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/line-30d-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/line-30d-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line-30d-dark.svg"><img src="assets/line-30d-light.svg" width="100%" alt="255 contributions in the last 30 days"></picture>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/whoami-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/whoami-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg"><img src="assets/whoami-light.svg" width="100%" alt="whoami: abhay, App Developer &amp; ML Engineer, AKGEC, India. I bridge robust backend logic and intuitive UIs with AI-driven automation. Now: 3rd-year B.Tech CSE @ Ajay Kumar Garg Engineering College. Building Flutter apps, ML models &amp; AI automation. Practicing DSA &amp; LeetCode."></picture>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/label-ship-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/label-ship-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/label-ship-dark.svg"><img src="assets/label-ship-light.svg" width="100%" alt="What I ship"></picture>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhay-Pratap-Singh-7&theme=tokyo-night" alt="Daily Activity Graph" />
+<a href="https://github.com/Abhay-Pratap-Singh-7/mind-scroll"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/app-mind-scroll-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/app-mind-scroll-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/app-mind-scroll-dark.svg"><img src="assets/app-mind-scroll-light.svg" width="49%" alt="Mind Scroll: An app to block reels and shorts distractions. Open source, TypeScript, GitHub."></picture></a>
+<a href="https://github.com/Abhay-Pratap-Singh-7/Ai-Destroy-Snake"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/app-ai-destroy-snake-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/app-ai-destroy-snake-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/app-ai-destroy-snake-dark.svg"><img src="assets/app-ai-destroy-snake-light.svg" width="49%" alt="AI Destroy Snake: Reinforcement Learning agent trained to play Snake. Open source, Python, Reinforcement Learning."></picture></a>
+<a href="https://github.com/Abhay-Pratap-Singh-7/Practice-English-App"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/app-practice-english-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/app-practice-english-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/app-practice-english-dark.svg"><img src="assets/app-practice-english-light.svg" width="49%" alt="Practice English: A web app to practice English on a daily basis. Open source, TypeScript, Web App."></picture></a>
+<a href="https://github.com/Abhay-Pratap-Singh-7/YouQuiz-Project"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/app-youquiz-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/app-youquiz-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/app-youquiz-dark.svg"><img src="assets/app-youquiz-light.svg" width="49%" alt="YouQuiz: GPT-powered MCQ quiz generator from YouTube videos. Open source, JavaScript, GPT API."></picture></a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%"/>
-</p>
+<p align="center"><sub>more ships: <a href="https://github.com/Abhay-Pratap-Singh-7/RealTime-Voice-Agent">RealTime-Voice-Agent</a> · <a href="https://github.com/Abhay-Pratap-Singh-7/LeetCodeTracker">LeetCodeTracker</a> · <a href="https://github.com/Abhay-Pratap-Singh-7/NASA-Space-Explorer">NASA-Space-Explorer</a> · <a href="https://github.com/Abhay-Pratap-Singh-7/Currency_Converter">Currency_Converter</a></sub></p>
+
+<p align="center"><sub>Drawn in the sticker-board design system · numbers redrawn every night by a GitHub Action · <a href="https://github.com/Abhay-Pratap-Singh-7">Abhay-Pratap-Singh-7</a></sub></p>

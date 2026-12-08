@@ -1,0 +1,380 @@
+{
+ "fetched": "2026-12-08",
+ "good": {
+  "repos": "2026-12-08"
+ },
+ "sources": {
+  "repos": {
+   "public_repos": 40,
+   "stars": 0,
+   "downloads": 6,
+   "repos": {
+    "Abhay-Pratap-Singh-7": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": ""
+    },
+    "Abhay-Pratap-Singh-7.github.io": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": ""
+    },
+    "Ai-Destroy-Snake": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Training a Reinforcement Learning model to learn and play Snake Game in Python.",
+     "language": "Python"
+    },
+    "ALIGN": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "AI tool that takes multiple resumes, analyzes them, scores them, and returns the best candidate with explanations.",
+     "language": "TypeScript"
+    },
+    "App-Development": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "C++"
+    },
+    "ArvyaX": {
+     "stars": 0,
+     "downloads": 4,
+     "tag": "ArvyaX",
+     "description": "",
+     "language": "Dart"
+    },
+    "ChatBot": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Created a chatbot using only HTML, CSS and JS. Used Open Router for Ai Api for response.",
+     "language": "CSS"
+    },
+    "CityOne-SuperApp": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "An Internship Assessment Project.",
+     "language": "Dart"
+    },
+    "Currency_Converter": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "An Android app to convert USD into Indian Rupee.",
+     "language": "C++"
+    },
+    "DSA": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Learning and Coding the Data Structure and Algorithms by Striver A2Z DSA Sheet.",
+     "language": "C++"
+    },
+    "FastAPI": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Leaning fastAPI from Ssali Jonathan",
+     "language": "Python"
+    },
+    "FlyingPlane": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "HTML"
+    },
+    "FlyingPlaneIndex": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "HTML"
+    },
+    "FutureFeatures": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Contains features documentation for different architectures to be used for MVP.",
+     "language": ""
+    },
+    "Gately-Backend": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "JavaScript"
+    },
+    "Instagram-Home-Page": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "Dart"
+    },
+    "Java-Practice": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "Java"
+    },
+    "LeetCodeTracker": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "JavaScript"
+    },
+    "Machine-Learning": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Learning basics to Advanced Machine Learning concept from famous book \"Hands-On Machine Learning with Scikit Learn Keras and TensorFlow\".",
+     "language": "Jupyter Notebook"
+    },
+    "mind-scroll": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "An app to block reel/shorts app",
+     "language": "TypeScript"
+    },
+    "ML-Project-1": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "HTML"
+    },
+    "ML-Project-2": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "HTML"
+    },
+    "ModernPortfolio": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "CSS"
+    },
+    "NASA-Space-Explorer": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Created a web application to show today's Space Photo by NASA. NASA daily uploads a photo of Space and I used there API to fetch that Image URL and Description and also a functionality to go to previous or next Date.",
+     "language": "JavaScript"
+    },
+    "neetcode-submissions": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "My NeetCode.io problem submissions",
+     "language": "C++"
+    },
+    "peblo": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "HTML"
+    },
+    "Portfolio": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Created a portfolio by Google Firebase Studio.",
+     "language": "TypeScript"
+    },
+    "Practice-English-App": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "A web app to practice english on daily basis",
+     "language": "TypeScript"
+    },
+    "ProjectGestures": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "JavaScript"
+    },
+    "Python": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Learning Python from  Corey Schafer YouTube Channel",
+     "language": "Python"
+    },
+    "Quiz-Web-Application": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Created a web application of Quiz using HTML, CSS and JS only. ",
+     "language": "JavaScript"
+    },
+    "react": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "JavaScript"
+    },
+    "RealTime-Voice-Agent": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": ""
+    },
+    "Resume-Selector": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "A project using FastApi, Gemini-2.5-pro model to select out best resume among a stack of resumes.",
+     "language": "TypeScript"
+    },
+    "RiniPanditDemo": {
+     "stars": 0,
+     "downloads": 2,
+     "tag": "Rini_Pandit_Astro",
+     "description": "",
+     "language": "Dart"
+    },
+    "Task-Submission": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "HTML"
+    },
+    "TEAM-CONATUS": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "Python"
+    },
+    "Tekken3Online": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "JavaScript"
+    },
+    "Weather-Web-Application": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Created a weather we application which let you know temperature, wind speed, condition and humidity of a city.",
+     "language": "CSS"
+    },
+    "YouQuiz-Project": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Created a web application which use GPT API to make MCQ quiz from any YouTube video. Just search for YouTube video and start quiz to test your learning based on what you watch latest.",
+     "language": "JavaScript"
+    }
+   }
+  }
+ },
+ "years": {
+  "2024": {
+   "total": 1,
+   "days": {
+    "2024-10-06": 1
+   }
+  },
+  "2025": {
+   "total": 163,
+   "days": {
+    "2025-08-10": 1,
+    "2025-08-17": 1,
+    "2025-08-24": 5,
+    "2025-09-14": 1,
+    "2025-09-21": 2,
+    "2025-10-12": 1,
+    "2025-10-19": 3,
+    "2025-11-09": 2,
+    "2025-11-23": 4,
+    "2025-11-30": 10,
+    "2025-08-11": 1,
+    "2025-08-25": 1,
+    "2025-09-15": 1,
+    "2025-10-27": 1,
+    "2025-11-17": 3,
+    "2025-11-24": 1,
+    "2025-08-05": 1,
+    "2025-08-12": 5,
+    "2025-08-19": 2,
+    "2025-08-26": 2,
+    "2025-09-02": 4,
+    "2025-09-09": 1,
+    "2025-09-16": 1,
+    "2025-09-30": 1,
+    "2025-10-14": 1,
+    "2025-10-21": 1,
+    "2025-10-28": 1,
+    "2025-11-18": 2,
+    "2025-11-25": 2,
+    "2025-12-02": 2,
+    "2025-04-16": 3,
+    "2025-08-06": 1,
+    "2025-08-13": 1,
+    "2025-08-20": 1,
+    "2025-08-27": 10,
+    "2025-09-03": 1,
+    "2025-09-10": 4,
+    "2025-09-17": 1,
+    "2025-10-01": 3,
+    "2025-10-22": 3,
+    "2025-10-29": 2,
+    "2025-11-05": 3,
+    "2025-12-03": 2,
+    "2025-08-07": 1,
+    "2025-08-14": 1,
+    "2025-09-04": 1,
+    "2025-09-11": 1,
+    "2025-09-18": 3,
+    "2025-10-02": 1,
+    "2025-10-23": 1,
+    "2025-10-30": 2,
+    "2025-11-06": 5,
+    "2025-11-20": 1,
+    "2025-08-08": 1,
+    "2025-08-15": 1,
+    "2025-08-22": 2,
+    "2025-08-29": 2,
+    "2025-09-12": 1,
+    "2025-09-19": 1,
+    "2025-10-03": 1,
+    "2025-10-24": 2,
+    "2025-10-31": 2,
+    "2025-11-21": 2,
+    "2025-08-09": 1,
+    "2025-08-16": 3,
+    "2025-08-30": 8,
+    "2025-09-06": 1,
+    "2025-09-13": 2,
+    "2025-09-20": 1,
+    "2025-10-18": 9,
+    "2025-11-22": 2,
+    "2025-11-29": 5
+   }
+  }
+ }
+}

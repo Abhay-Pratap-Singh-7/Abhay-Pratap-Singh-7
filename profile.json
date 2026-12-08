@@ -1,0 +1,93 @@
+{
+  "_about": "Hand-kept facts for the profile. Numbers that change by themselves (contributions, streaks, repos, stars, downloads) are fetched by scripts/fetch.py.",
+  "user": "Abhay-Pratap-Singh-7",
+  "name": "Abhay",
+  "full_name": "Abhay Pratap Singh",
+  "handle": "abhay",
+  "role": "App Developer & ML Engineer",
+  "terminal_host": "abhay@akgec: ~",
+  "sticker_text": "@abhay-7",
+  "created": {
+    "value": "2024-10-06",
+    "source": "GitHub API users/Abhay-Pratap-Singh-7, created_at",
+    "as_of": "2026-12-08"
+  },
+  "tagline": {
+    "value": "App Developer & ML Engineer · CSE @ AKGEC",
+    "source": "GitHub profile README",
+    "as_of": "2026-12-08"
+  },
+  "whoami_line": "I bridge robust backend logic and intuitive UIs with AI-driven automation.",
+  "location": {
+    "value": "AKGEC, India",
+    "source": "GitHub profile README",
+    "as_of": "2026-12-08"
+  },
+  "links": {
+    "email": {"label": "Email", "handle": "", "url": "mailto:abhaypratapsingh2993@gmail.com"},
+    "linkedin": {"label": "LinkedIn", "handle": "", "url": "https://www.linkedin.com/in/abhay-pratap-singh-245a32328/"},
+    "leetcode": {"label": "LeetCode", "handle": "", "url": "https://leetcode.com/u/18WAgXvMr1/"},
+    "resume": {"label": "Resume", "handle": "", "url": "https://drive.google.com/file/d/1_Co-nOfFxO55DOCKlBY2Ys8DsRpjNBm-/view?usp=sharing"}
+  },
+  "apps": [
+    {
+      "id": "mind-scroll",
+      "name": "Mind Scroll",
+      "icon": "icons/mind-scroll.png",
+      "line": "An app to block reels and shorts distractions.",
+      "status": "open source",
+      "chips": [["TypeScript", "lx"], ["Focus", "bd"], ["Mobile", "x"]],
+      "fact": ["TypeScript", "stars", "GitHub"],
+      "tint": "lx",
+      "url": "https://github.com/Abhay-Pratap-Singh-7/mind-scroll",
+      "repo": "mind-scroll"
+    },
+    {
+      "id": "ai-destroy-snake",
+      "name": "AI Destroy Snake",
+      "icon": "icons/ai-destroy-snake.png",
+      "line": "Reinforcement Learning agent trained to play Snake.",
+      "status": "open source",
+      "chips": [["Python", "lx"], ["RL", "rd"], ["AI", "li"]],
+      "fact": ["Python", "Reinforcement Learning"],
+      "tint": "bd",
+      "url": "https://github.com/Abhay-Pratap-Singh-7/Ai-Destroy-Snake",
+      "repo": "Ai-Destroy-Snake"
+    },
+    {
+      "id": "practice-english",
+      "name": "Practice English",
+      "icon": "icons/practice-english.png",
+      "line": "A web app to practice English on a daily basis.",
+      "status": "open source",
+      "chips": [["TypeScript", "lx"], ["Web App", "yt"], ["Daily", "li"]],
+      "fact": ["TypeScript", "Web App"],
+      "tint": "rd",
+      "url": "https://github.com/Abhay-Pratap-Singh-7/Practice-English-App",
+      "repo": "Practice-English-App"
+    },
+    {
+      "id": "youquiz",
+      "name": "YouQuiz",
+      "icon": "icons/youquiz.png",
+      "line": "GPT-powered MCQ quiz generator from YouTube videos.",
+      "status": "open source",
+      "chips": [["JavaScript", "li"], ["GPT API", "yt"], ["YouTube", "x"]],
+      "fact": ["JavaScript", "GPT API"],
+      "tint": "li",
+      "url": "https://github.com/Abhay-Pratap-Singh-7/YouQuiz-Project",
+      "repo": "YouQuiz-Project"
+    }
+  ],
+  "more": [
+    {"name": "RealTime-Voice-Agent", "url": "https://github.com/Abhay-Pratap-Singh-7/RealTime-Voice-Agent"},
+    {"name": "LeetCodeTracker", "url": "https://github.com/Abhay-Pratap-Singh-7/LeetCodeTracker"},
+    {"name": "NASA-Space-Explorer", "url": "https://github.com/Abhay-Pratap-Singh-7/NASA-Space-Explorer"},
+    {"name": "Currency_Converter", "url": "https://github.com/Abhay-Pratap-Singh-7/Currency_Converter"}
+  ],
+  "now": [
+    "3rd-year B.Tech CSE @ Ajay Kumar Garg Engineering College",
+    "Building Flutter apps, ML models & AI automation",
+    "Practicing DSA & LeetCode"
+  ]
+}
