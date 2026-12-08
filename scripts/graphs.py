@@ -51,8 +51,8 @@ def level_of(count, top):
 
 
 def level_colors(s):
-    top = s.col("pop") if s.theme == "dark" else mix(s.col("go"), s.col("line"), 0.55)
-    return [mix(s.col("muted"), s.col("card"), 0.14), s.col("li"), mix(s.col("go"), s.col("li"), 0.5), s.col("go"), top]
+    return [mix(s.col("muted"), s.col("card"), 0.14), s.col("li"), mix(s.col("go"), s.col("li"), 0.5), s.col("go"),
+            mix(s.col("go"), s.col("line"), 0.55)]
 
 
 def _lum(hexc):
