@@ -302,7 +302,7 @@ def app(t, a, data, P):
     nx = x + 108
     size = fit_size(a["name"], "f700", 28, w - 108 - 20, 26)
     s.text(nx, y + 66, a["name"], "f700", size)
-    s.chip(nx, y + 76, a["status"], "go", "m500", 13, 24, 10, 1.5, 12, 0, "#062b16")
+    s.chip(nx, y + 76, a["status"], "go", "m500", 13, 24, 10, 1.5, 12, 0, "on-pop")
     arrow(s, x + w - 46, y + 14, 28)
     lines = wrap(a["line"], "f500", 19, w - 40)
     if len(lines) > 2:

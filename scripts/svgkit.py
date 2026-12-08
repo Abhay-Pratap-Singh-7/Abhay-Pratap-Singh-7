@@ -146,7 +146,7 @@ class Svg:
         return w
 
     def pill(self, x, y, label, fill="go", tcol=None, size=11):
-        tcol = tcol or ("#062b16" if fill == "go" else "text")
+        tcol = tcol or ("on-pop" if fill == "go" else "text")
         return self.chip(x, y, label, fill, "m500", size, 20, 10, 1.5, 10, 0, tcol)
 
     def zlogo(self, x, y, s):

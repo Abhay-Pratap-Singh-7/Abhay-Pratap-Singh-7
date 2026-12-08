@@ -93,7 +93,7 @@ def app_phone(t, a, data, P):
         s.text(nx, base + k * lh, line, "f700", size)
     status = a.get("status_phone", a["status"])
     psize = fit_size(status, "m500", 32, w - 44 - 28, 24)       # about 11.5 px on a phone, 8.7 px at the 24 floor
-    s.chip(x + 22, row_y + row_h + 16, status, "go", "m500", psize, psize + 12, 14, 1.5, 12, 0, "#062b16")
+    s.chip(x + 22, row_y + row_h + 16, status, "go", "m500", psize, psize + 12, 14, 1.5, 12, 0, "on-pop")
     return s
 
 
